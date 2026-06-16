@@ -1,5 +1,3 @@
-## Battlefield backgrounds on magical terrains
----------------
 | Surface                                                                                                                                 | Underground                                                                                                                     |
 | :---:                                                                                                                                   | :---:                                                                                                                           |
 | <img title="Cursed Ground" src="https://heroes.thelazy.net/images/thumb/c/c2/Combat_Cursed-Ground.png/487px-Combat_Cursed-Ground.png"/> | <img title="Cursed Ground" width="487" src="https://github.com/Paracelsus83/H3Landscape/raw/main/Landscape/img/CmBkRghUg.bmp"/> |
@@ -11,6 +9,8 @@
 | <img title="Lucid Pools" src="https://heroes.thelazy.net/images/thumb/a/a9/Combat_Lucid-Pools.png/487px-Combat_Lucid-Pools.png"/>       | <img title="Lucid Pools" width="487" src="https://github.com/Paracelsus83/H3Landscape/raw/main/Landscape/img/CmBkLPUg.bmp"/>    |
 | <img title="Magic Clouds" src="https://heroes.thelazy.net/images/thumb/1/1f/Combat_Magic-Clouds.png/487px-Combat_Magic-Clouds.png"/>    | <img title="Magic Clouds" width="487" src="https://github.com/Paracelsus83/H3Landscape/raw/main/Landscape/img/CmBkMCUg.bmp"/>   |
 | <img title="Rockland" src="https://heroes.thelazy.net/images/thumb/4/45/Combat_Rockland.png/487px-Combat_Rockland.png"/>                | <img title="Rockland" width="487" src="https://github.com/Paracelsus83/H3Landscape/raw/main/Landscape/img/CmBkRkUg.bmp"/>       |
-| <img title="Cracked Ice" src="https://heroes.thelazy.net/images/thumb/6/61/Combat_Cracked-Ice.png/487px-Combat_Cracked-Ice.png"/>       | <img title="Cracked Ice" width="487" src="https://github.com/Paracelsus83/H3Landscape/raw/main/Landscape/img/CmBkIceUg.bmp"/>   |
+| <img title="Cracked Ice" src="https://heroes.thelazy.net/images/thumb/6/61/Combat_Cracked-Ice.png/487px-Combat_Cracked-Ice.png"/>       | <img title="Cracked Ice" src="Bf/Underground_Ice.jpg"/>                                                                         |
 | <img title="Dunes" src="https://heroes.thelazy.net/images/thumb/2/20/Combat_Dunes.png/487px-Combat_Dunes.png"/>                         | <img title="Dunes" width="487" src="https://github.com/Paracelsus83/H3Landscape/raw/main/Landscape/img/CmBkDunUg.bmp"/>         |
 | <img title="Fields of Glory" src="https://heroes.thelazy.net/images/thumb/8/8c/Combat_Fields-of-Glory.png/487px-Combat_Fields-of-Glory.png"/> | <img title="Fields of Glory" width="487" src="https://github.com/Paracelsus83/H3Landscape/raw/main/Landscape/img/CmBkFGUg.bmp"/> |
+
+← [Battlefield backgrounds](Battlefield-backgrounds)

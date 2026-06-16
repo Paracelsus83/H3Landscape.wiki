@@ -1,8 +1,6 @@
-## Regular battlefield backgrounds
----------------
-| Surface                                                                                                                             | Underground                                                                                                                   |
+| Surface                                                                                                                             | Underworld                                                                                                                    |
 | :---:                                                                                                                               | :---:                                                                                                                         |
-| <img title="Dirt" src="https://heroes.thelazy.net/images/thumb/8/8e/Combat_Dirt-Mountains.png/487px-Combat_Dirt-Mountains.png"/>    | <img title="Dirt" src="Underground_Dirt.jpg"/>                                                                                |
+| <img title="Dirt" src="https://heroes.thelazy.net/images/thumb/8/8e/Combat_Dirt-Mountains.png/487px-Combat_Dirt-Mountains.png"/>    | <img title="Dirt" src="Bf/Underground_Dirt.jpg"/>                                                                             |
 | <img title="Sand" src="https://heroes.thelazy.net/images/thumb/f/f9/Combat_Sand-Desert.png/487px-Combat_Sand-Desert.png"/>          | <img title="Sand" src="https://heroes.thelazy.net/images/thumb/7/72/Combat_Sand-Desert-Underground.png/487px-Combat_Sand-Desert-Underground.png"/> |
 | <img title="Grass" src="https://heroes.thelazy.net/images/thumb/e/e4/Combat_Grass-Mountains.png/487px-Combat_Grass-Mountains.png"/> | <img title="Grass" width="487" src="https://github.com/Paracelsus83/H3Landscape/raw/main/Landscape/img/CmBkGrUg.bmp"/>        |
 | <img title="Snow" src="https://heroes.thelazy.net/images/thumb/0/04/Combat_Snow-Mountains.png/487px-Combat_Snow-Mountains.png"/>    | <img title="Snow" width="487" src="https://github.com/Paracelsus83/H3Landscape/raw/main/Landscape/img/CmBkSnUg.bmp"/>         |
@@ -12,3 +10,5 @@
 | <img title="Lava" src="https://heroes.thelazy.net/images/thumb/b/be/Combat_Lava_%28HotA%29.png/487px-Combat_Lava_%28HotA%29.png"/>  | <img title="Lava" width="487" src="https://github.com/Paracelsus83/H3Landscape/raw/main/Landscape/img/CmBkLvUg.bmp"/>         |
 | <img title="Highlands" src="https://heroes.thelazy.net/images/thumb/7/76/Combat_Highlands.png/487px-Combat_Highlands.png"/>         | <img title="Fairy Grass" width="487" src="https://github.com/Paracelsus83/H3Landscape/raw/main/Landscape/img/CmBkFGrUg.bmp"/> |
 | <img title="Wasteland" src="https://heroes.thelazy.net/images/thumb/9/9f/Combat_Wasteland.png/487px-Combat_Wasteland.png"/>         | <img title="Wasteland" width="487" src="https://github.com/Paracelsus83/H3Landscape/raw/main/Landscape/img/CmBkWlUg.bmp"/>    |
+
+← [Battlefield backgrounds](Battlefield-backgrounds)
